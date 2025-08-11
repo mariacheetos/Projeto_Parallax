@@ -1,0 +1,71 @@
+html,
+body {
+    margin: 0;
+    height: 100%;
+    font-family: Lato, sans-serif;
+    color: #1d0202;
+}
+
+.parallax1 {
+    position: relative;
+    background-image: url("../img/img_parallax.jpg");
+    height: 100%;
+    opacity: 0.35;
+    background-attachment: fixed;
+    /*fixa a imagem e permite que os outros elementos da página rolem*/
+    background-position: center;/*posiciona a imagem de forma centralizada, mesmo que o browser seja redimensionado*/
+    background-repeat: no-repeat;/*caso a tela seja m,aior que a imagem, não permetirá que a imagem seja repetida nos lados*/
+    background-size: cover;/*redimensiona a imagem de forma que ocupe a área visível da tela, mantendo a proporção*/
+}
+
+.caption{
+    /*altera a pposição do texto*/
+    position:absolute;
+    left:0;
+    top:50%;
+    width:100%;
+    text-align: center;
+}
+
+.caption span.border{
+    /*altera as características do texto: cor do fundo, cor do texto, espaçamento, tamanho da fonte e espaçamento entre carateres*/
+    background-color: red;
+    color: white;
+    padding:20px;
+    font-size: 25px;
+    letter-spacing: 10px;
+}
+
+.box1{
+    background-color: rgb(180, 180, 180);
+    text-align: justify;
+    padding: 50px 80px;
+}
+
+.parallax2{
+    position: relative;
+    background-image: url("../img/img_parallax2.jpg");
+    height:100%;
+    opacity:0.65;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.box2{
+    background-color: rgb(180, 180, 180);
+    text-align: justify;
+    padding: 50px 80px;
+}
+
+.parallax3{
+    position:relative;
+    background-image: url("../img/img_parallax3.jpg");
+    height: 100%;
+    opacity:0.55;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
